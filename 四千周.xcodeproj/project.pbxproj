@@ -1,0 +1,485 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0B9A3CE022929FA93FF36AF2 /* FourThousandWeeksApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BAB0645B63DE21F54624E25 /* FourThousandWeeksApp.swift */; };
+		668286E3A96A39D7E86B64C0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDCB69298483DD609E6002D3 /* ContentView.swift */; };
+		70ED1B3F89AD292371B7E323 /* 四千周Widget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DA47B4DBD5B73BEC93A2BE16 /* 四千周Widget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		93271F6609FE169B1D77EE8B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9FA7E7E68067EA3A842B9E96 /* Assets.xcassets */; };
+		C28B93194FD3CF507C7E21AC /* MaShanZheng-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BBADB2A83137EE3799E15174 /* MaShanZheng-Regular.ttf */; };
+		C69AF51333970A99E301D61D /* FourThousandWeeksWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9412B8E28D250B04A666AF13 /* FourThousandWeeksWidget.swift */; };
+		D8B57405A68A71A9296E4611 /* MaShanZheng-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BBADB2A83137EE3799E15174 /* MaShanZheng-Regular.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E18E0F93283D5A80918360CF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2384F04FF7B4E0CFD3F38638 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7F26A2BDF541A5FD2B84878E;
+			remoteInfo = FourThousandWeeksWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		363D99A877BB269A01BDE269 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				70ED1B3F89AD292371B7E323 /* 四千周Widget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		5454B83F5EFB373D46BE32CA /* 四千周.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "四千周.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8BAB0645B63DE21F54624E25 /* FourThousandWeeksApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FourThousandWeeksApp.swift; sourceTree = "<group>"; };
+		9412B8E28D250B04A666AF13 /* FourThousandWeeksWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FourThousandWeeksWidget.swift; sourceTree = "<group>"; };
+		9FA7E7E68067EA3A842B9E96 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BBADB2A83137EE3799E15174 /* MaShanZheng-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "MaShanZheng-Regular.ttf"; sourceTree = "<group>"; };
+		C5794CEF0F29BF99B2AABC67 /* FourThousandWeeksWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FourThousandWeeksWidget.entitlements; sourceTree = "<group>"; };
+		D2AB63E259E507B490F5C445 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		DA47B4DBD5B73BEC93A2BE16 /* 四千周Widget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "四千周Widget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDCB69298483DD609E6002D3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0F178F004308E0E05C1AEEF8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5454B83F5EFB373D46BE32CA /* 四千周.app */,
+				DA47B4DBD5B73BEC93A2BE16 /* 四千周Widget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		73751B0BCEC6BF4F065AF8C4 = {
+			isa = PBXGroup;
+			children = (
+				9FA7E7E68067EA3A842B9E96 /* Assets.xcassets */,
+				F3180C62ED5691FE963962B7 /* Fonts */,
+				777FEBDA85C9958FBB69B092 /* Sources */,
+				DA141862007995F935721062 /* Widgets */,
+				0F178F004308E0E05C1AEEF8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		777FEBDA85C9958FBB69B092 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				EDCB69298483DD609E6002D3 /* ContentView.swift */,
+				8BAB0645B63DE21F54624E25 /* FourThousandWeeksApp.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		DA141862007995F935721062 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				C5794CEF0F29BF99B2AABC67 /* FourThousandWeeksWidget.entitlements */,
+				9412B8E28D250B04A666AF13 /* FourThousandWeeksWidget.swift */,
+				D2AB63E259E507B490F5C445 /* Info.plist */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		F3180C62ED5691FE963962B7 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				BBADB2A83137EE3799E15174 /* MaShanZheng-Regular.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		126D86BDAC104C1F76F71F66 /* 四千周 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 21BFE39C6C3BB650CF0328B6 /* Build configuration list for PBXNativeTarget "四千周" */;
+			buildPhases = (
+				9E2A6A7FE7BF9FB30A5C819B /* Sources */,
+				DD22D9E54B8043EA498ED817 /* Resources */,
+				363D99A877BB269A01BDE269 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				60FC073994E4838F22826ADE /* PBXTargetDependency */,
+			);
+			name = "四千周";
+			packageProductDependencies = (
+			);
+			productName = "四千周";
+			productReference = 5454B83F5EFB373D46BE32CA /* 四千周.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7F26A2BDF541A5FD2B84878E /* FourThousandWeeksWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D54074008276360BCC3A4BF9 /* Build configuration list for PBXNativeTarget "FourThousandWeeksWidget" */;
+			buildPhases = (
+				6E29EF9E692F0264953A4144 /* Sources */,
+				BD3A6F9A9EEBA9BD35059B68 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FourThousandWeeksWidget;
+			packageProductDependencies = (
+			);
+			productName = FourThousandWeeksWidget;
+			productReference = DA47B4DBD5B73BEC93A2BE16 /* 四千周Widget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2384F04FF7B4E0CFD3F38638 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					126D86BDAC104C1F76F71F66 = {
+						DevelopmentTeam = V7439G9SY8;
+						ProvisioningStyle = Automatic;
+					};
+					7F26A2BDF541A5FD2B84878E = {
+						DevelopmentTeam = V7439G9SY8;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 342D775A3235BCDB70038E1C /* Build configuration list for PBXProject "四千周" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 73751B0BCEC6BF4F065AF8C4;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7F26A2BDF541A5FD2B84878E /* FourThousandWeeksWidget */,
+				126D86BDAC104C1F76F71F66 /* 四千周 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BD3A6F9A9EEBA9BD35059B68 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C28B93194FD3CF507C7E21AC /* MaShanZheng-Regular.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD22D9E54B8043EA498ED817 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				93271F6609FE169B1D77EE8B /* Assets.xcassets in Resources */,
+				D8B57405A68A71A9296E4611 /* MaShanZheng-Regular.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6E29EF9E692F0264953A4144 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C69AF51333970A99E301D61D /* FourThousandWeeksWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9E2A6A7FE7BF9FB30A5C819B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				668286E3A96A39D7E86B64C0 /* ContentView.swift in Sources */,
+				0B9A3CE022929FA93FF36AF2 /* FourThousandWeeksApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		60FC073994E4838F22826ADE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7F26A2BDF541A5FD2B84878E /* FourThousandWeeksWidget */;
+			targetProxy = E18E0F93283D5A80918360CF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4A6E9F4227DDA8EA49A1A11F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Generated/四千周.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Generated/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fourthousandweeks;
+				PRODUCT_NAME = "四千周";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5A8E62940A2C36A90CCDF593 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widgets/FourThousandWeeksWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fourthousandweeks.widgetext2026;
+				PRODUCT_NAME = "四千周Widget";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		72E016372931D8A19FB8EFBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = V7439G9SY8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A74E0536E84865FCDEBBF525 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = V7439G9SY8;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B79A5BACD7B5DC4EA6D1DE4C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widgets/FourThousandWeeksWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fourthousandweeks.widgetext2026;
+				PRODUCT_NAME = "四千周Widget";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C097982D04F70F419722A4C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Generated/四千周.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Generated/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fourthousandweeks;
+				PRODUCT_NAME = "四千周";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		21BFE39C6C3BB650CF0328B6 /* Build configuration list for PBXNativeTarget "四千周" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A6E9F4227DDA8EA49A1A11F /* Debug */,
+				C097982D04F70F419722A4C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		342D775A3235BCDB70038E1C /* Build configuration list for PBXProject "四千周" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				72E016372931D8A19FB8EFBA /* Debug */,
+				A74E0536E84865FCDEBBF525 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D54074008276360BCC3A4BF9 /* Build configuration list for PBXNativeTarget "FourThousandWeeksWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A8E62940A2C36A90CCDF593 /* Debug */,
+				B79A5BACD7B5DC4EA6D1DE4C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2384F04FF7B4E0CFD3F38638 /* Project object */;
+}
