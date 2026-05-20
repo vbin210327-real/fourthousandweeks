@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>四千周隐私政策</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --paper: #f8f4ec;
+        --ink: #171512;
+        --muted: #686159;
+        --line: #d8d0c4;
+        --accent: #9fb28d;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", sans-serif;
+        line-height: 1.72;
+      }
+
+      main {
+        width: min(760px, calc(100% - 36px));
+        margin: 0 auto;
+        padding: 56px 0 72px;
+      }
+
+      header {
+        border-bottom: 1px solid var(--line);
+        margin-bottom: 34px;
+        padding-bottom: 26px;
+      }
+
+      h1 {
+        font-size: clamp(30px, 6vw, 46px);
+        line-height: 1.16;
+        margin: 0 0 12px;
+        letter-spacing: 0;
+      }
+
+      h2 {
+        font-size: 22px;
+        line-height: 1.35;
+        margin: 34px 0 10px;
+      }
+
+      p,
+      li {
+        font-size: 17px;
+      }
+
+      p {
+        margin: 0 0 14px;
+      }
+
+      ul {
+        margin: 0 0 14px;
+        padding-left: 1.25em;
+      }
+
+      .date,
+      .note {
+        color: var(--muted);
+      }
+
+      .highlight {
+        background: color-mix(in srgb, var(--accent) 32%, transparent);
+        border-radius: 999px;
+        padding: 1px 8px 2px;
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        margin-top: 42px;
+        padding-top: 22px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>四千周隐私政策</h1>
+        <p class="date">生效日期：2026 年 5 月 20 日</p>
+        <p>四千周尊重你的隐私。本政策说明四千周如何处理与应用功能相关的信息。</p>
+      </header>
+
+      <section>
+        <h2>我们收集的信息</h2>
+        <p>四千周只需要你输入出生日期，用于计算已经走过的周数、剩余周数和人生进度。</p>
+        <p>我们不会要求你创建账号，也不会收集姓名、邮箱、电话号码、精确位置、通讯录、照片或其他与身份识别相关的信息。</p>
+      </section>
+
+      <section>
+        <h2>信息如何使用</h2>
+        <p>出生日期仅用于以下功能：</p>
+        <ul>
+          <li>在主应用中显示你已经走过的周数、剩余周数和进度百分比。</li>
+          <li>让主屏幕小组件和锁屏小组件显示同一份进度信息。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>信息如何存储</h2>
+        <p>你的出生日期保存在你的设备本地。为了让小组件能够读取同一份数据，四千周会使用 iOS 的 App Group 本地存储能力。</p>
+        <p><span class="highlight">这些数据不会被上传到我们的服务器。</span>四千周目前没有服务器端账号系统，也不会把你的出生日期同步到云端。</p>
+      </section>
+
+      <section>
+        <h2>第三方服务与追踪</h2>
+        <p>四千周不包含广告 SDK、分析 SDK 或第三方追踪工具。我们不会为了广告或画像目的追踪你在其他应用或网站中的活动。</p>
+      </section>
+
+      <section>
+        <h2>信息共享</h2>
+        <p>我们不会出售、出租或与第三方共享你的出生日期。除非法律要求，我们不会向外部披露你的本地数据。</p>
+      </section>
+
+      <section>
+        <h2>删除数据</h2>
+        <p>你可以通过删除四千周应用来移除应用保存在设备上的本地数据。重新安装后，你可以重新输入出生日期。</p>
+      </section>
+
+      <section>
+        <h2>儿童隐私</h2>
+        <p>四千周不是面向儿童设计的应用。我们不会有意收集儿童的个人信息。</p>
+      </section>
+
+      <section>
+        <h2>政策更新</h2>
+        <p>如果未来应用的数据处理方式发生变化，我们会更新本隐私政策，并在页面中标明新的生效日期。</p>
+      </section>
+
+      <section>
+        <h2>联系我们</h2>
+        <p>如果你对本隐私政策有任何问题，可以通过四千周的 GitHub 仓库联系开发者：</p>
+        <p><a href="https://github.com/vbin210327-real/fourthousandweeks">https://github.com/vbin210327-real/fourthousandweeks</a></p>
+      </section>
+
+      <footer>
+        <p class="note">本页面用于说明四千周 app 的隐私实践，可作为 App Store Connect 隐私政策链接使用。</p>
+      </footer>
+    </main>
+  </body>
+</html>
